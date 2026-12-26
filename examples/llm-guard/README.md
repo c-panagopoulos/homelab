@@ -16,4 +16,4 @@ It has no dependencies. With a recent Node.js:
 npm test
 ```
 
-**What it does not do:** it does not prove that an explanation is correct. It limits what a wrong one can contain. The real protection is that the model has no tools and that the facts are always shown next to its text.
+**What it does not do:** it does not prove that an explanation is correct. It limits what a wrong one can contain. For example, it checks "20 problems" but not "twenty problems", because it compares only digits and ids. The real protection is that the model has no tools and that the facts are always shown next to its text.

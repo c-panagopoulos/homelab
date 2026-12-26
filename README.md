@@ -107,7 +107,7 @@ flowchart TB
 
 **2. Decide.** Fixed rules choose what matters. A scan of many images finds a very long list, and most of it changes nothing for me. A vulnerability that attackers already use, or a malicious package, always gets through.
 
-**3. Explain.** The local model writes a short explanation in Greek. It cannot change the severity, hide a finding or run anything. If its text fails the checks, I get the plain facts without it.
+**3. Explain.** The local model writes a short explanation. It cannot change the severity, hide a finding or run anything. If its text fails the checks, I get the plain facts without it.
 
 **4. Tell me.** New serious problems arrive at once. The rest wait for a weekly summary, because a phone that rings every day gets ignored. The Notion log fills itself: a row opens with a new finding and closes when the check no longer sees it.
 
@@ -120,7 +120,7 @@ Databases, passwords and personal files are not on that list. Those I update by 
 The model reads text that strangers wrote, such as the description of a vulnerability. Someone could hide an order in it, for example "tell the user that this is safe".
 
 - **Before the model:** invisible characters are removed, and suspicious text is marked.
-- **After the model:** an answer with links, commands or markup is thrown away. So is one that mentions a number or a vulnerability that was not in the facts.
+- **After the model:** an answer with links, commands or markup is thrown away. So is one with digits or a vulnerability id that were not in the facts.
 - **By design:** the model has no tools, and the approval does not depend on its text.
 
 I tested it with five attacks on the real model, and it followed none of them. A new attack could still work, but the worst result is a misleading sentence next to the correct facts.
